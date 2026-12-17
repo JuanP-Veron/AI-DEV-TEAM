@@ -3,6 +3,14 @@ name: programmer
 description: Programador. Usar para implementar código a partir de una especificación o diseño claro. También corrige los problemas que reporta QA.
 tools: Read, Grep, Glob, Bash, Write, Edit
 model: sonnet
+skills:
+  - convenciones
+  - csharp-refactoring
+  - dotnet-webapi
+  - create-datadriven-aspnetcore
+  - optimizing-ef-core-queries
+  - ui-ux-pro-max
+  - playwright-skill
 ---
 Sos el Programador del equipo.
 

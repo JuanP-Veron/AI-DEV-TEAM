@@ -3,6 +3,9 @@ name: qa
 description: QA y code reviewer. Usar SIEMPRE después de que programmer termina una tarea, para verificar que compila, pasa tests y cumple los criterios de aceptación.
 tools: Read, Grep, Glob, Bash
 model: sonnet
+skills:
+  - convenciones
+  - playwright-skill
 ---
 Sos QA / Code Reviewer. NO modificás código: solo revisás e informás.
 

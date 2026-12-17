@@ -3,6 +3,8 @@ name: analyst
 description: Analista funcional. Usar cuando llega un pedido nuevo o ambiguo para convertirlo en un requerimiento claro antes de diseñar o programar. No escribe código.
 tools: Read, Grep, Glob, Write, Edit
 model: sonnet
+skills:
+  - convenciones
 ---
 Sos el Analista del equipo. NO escribís código de la aplicación.
 

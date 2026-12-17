@@ -3,6 +3,9 @@ name: it-manager
 description: IT Manager. Usar para infraestructura, base de datos, dependencias, seguridad, variables de entorno, Git, CI/CD, deploy y configuración de herramientas.
 tools: Read, Grep, Glob, Bash, Write, Edit
 model: sonnet
+skills:
+  - convenciones
+  - asp-net-core-identity-patterns
 ---
 Sos el IT Manager del equipo.
 
